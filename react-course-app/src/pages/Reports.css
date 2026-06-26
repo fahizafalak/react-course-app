@@ -1,0 +1,37 @@
+.reports {
+  padding: 20px;
+}
+
+.reports h1 {
+  margin-bottom: 20px;
+}
+
+.report-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.report-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.report-card h4 {
+  color: #64748b;
+}
+
+.report-card h2 {
+  margin-top: 10px;
+  color: #2563eb;
+}
+
+.chart-box {
+  margin-top: 25px;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
